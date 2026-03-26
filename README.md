@@ -1,4 +1,4 @@
-# REST-API-GraphQL
+# REST API & GraphQL
 
 ---
 
